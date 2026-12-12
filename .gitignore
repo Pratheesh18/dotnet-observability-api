@@ -1,0 +1,68 @@
+
+# ==============================
+# .NET build output
+# ==============================
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+# ==============================
+# Visual Studio / VS Code
+# ==============================
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+*.suo
+*.user
+*.sln.docstates
+
+# ==============================
+# User Secrets and environment
+# ==============================
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Local.json
+
+# ==============================
+# Serilog logs
+# ==============================
+logs/
+*.log
+
+# ==============================
+# Test results
+# ==============================
+TestResults/
+coverage/
+coverage.*
+
+# ==============================
+# Docker
+# ==============================
+docker-compose.override.yml
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# NuGet
+# ==============================
+*.nupkg
+*.snupkg
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.bak
+*.swp
