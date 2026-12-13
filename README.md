@@ -47,13 +47,3 @@ dotnet ef database update
 ```bash
 dotnet run
 ```
-
-## Roadmap
-
-- [ ] PostgreSQL distributed tracing.
-- [ ] Jaeger integration.
-- [ ] Prometheus metrics collection.
-- [ ] Grafana monitoring dashboards.
-- [ ] Docker Compose infrastructure.
-- [ ] Health checks and centralized exception handling.
-- [ ] Integration testing.
