@@ -12,18 +12,12 @@ public class ProductsController : ControllerBase
 {
     private readonly ApplicationDbContext _context;
 
-    private readonly ILogger<ProductsController> _logger;
     
-    public ProductsController(ApplicationDbContext context , ILogger<ProductsController> logger)
+    public ProductsController(ApplicationDbContext context)
     {
         _context = context;
-        _logger = logger;
     }
 
-    // public ProductsController(ILogger<ProductsController> logger)
-    // {
-    //     _logger = logger;
-    // }
 
     // GET : api/products
     [HttpGet]
@@ -53,8 +47,6 @@ public class ProductsController : ControllerBase
     {
         _context.Products.Add(product);
         await _context.SaveChangesAsync();
-
-        _logger.LogInformation("Creating a new product : {ProductName}",product.Name);
 
         return CreatedAtAction(
             nameof(GetProduct),
